@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7C948"/>
+      <stop offset="50%" stop-color="#D49B27"/>
+      <stop offset="100%" stop-color="#9E6B10"/>
+    </linearGradient>
+    <linearGradient id="innerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <circle cx="16" cy="16" r="15.5" fill="url(#goldGrad)"/>
+  <circle cx="16" cy="16" r="13" fill="url(#innerGrad)" stroke="#F7C948" stroke-width="0.8"/>
+  <path d="M16 6.5 L22.5 22.5 L19.4 22.5 L18 18.8 L14 18.8 L12.6 22.5 L9.5 22.5 Z M16 11.2 L14.8 16.2 L17.2 16.2 Z" fill="url(#goldGrad)"/>
+  <path d="M12.5 14.5 L19.5 14.5" stroke="#F7C948" stroke-width="1.3" stroke-linecap="round"/>
+</svg>
