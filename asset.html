@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Download ADC PNG Assets</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #0b1120; color: #fff; text-align: center; padding: 30px; }
+    canvas { border: 1px solid #24324d; border-radius: 12px; max-width: 100%; margin: 12px 0; }
+    a { display: inline-block; background: #f7c948; color: #0b1120; font-weight: 700; padding: 12px 22px; border-radius: 10px; text-decoration: none; margin: 10px; }
+  </style>
+</head>
+<body>
+  <h2>1. Token Logo (200×200 PNG)</h2>
+  <canvas id="icon" width="200" height="200"></canvas><br />
+  <a id="dlIcon" download="adc-logo-200x200.png">Download 200×200 PNG</a>
+
+  <h2>2. Project Banner (1280×430 PNG)</h2>
+  <canvas id="banner" width="1280" height="430"></canvas><br />
+  <a id="dlBanner" download="adc-banner-1280x430.png">Download 1280×430 PNG</a>
+
+  <script>
+    // Draw 200x200 Icon
+    const c1 = document.getElementById("icon").getContext("2d");
+    c1.fillStyle = "#0b1120";
+    c1.beginPath(); c1.arc(100, 100, 96, 0, Math.PI * 2); c1.fill();
+    c1.strokeStyle = "#f7c948"; c1.lineWidth = 8;
+    c1.beginPath(); c1.arc(100, 100, 92, 0, Math.PI * 2); c1.stroke();
+    c1.fillStyle = "#f7c948"; c1.font = "bold 115px system-ui, sans-serif";
+    c1.textAlign = "center"; c1.textBaseline = "middle";
+    c1.fillText("A", 100, 108);
+    document.getElementById("dlIcon").href = document.getElementById("icon").toDataURL("image/png");
+
+    // Draw 1280x430 Banner
+    const c2 = document.getElementById("banner").getContext("2d");
+    c2.fillStyle = "#0b1120"; c2.fillRect(0, 0, 1280, 430);
+    c2.strokeStyle = "#24324d"; c2.lineWidth = 4; c2.strokeRect(16, 16, 1248, 398);
+    c2.strokeStyle = "#f7c948"; c2.lineWidth = 6;
+    c2.beginPath(); c2.arc(230, 215, 95, 0, Math.PI * 2); c2.stroke();
+    c2.fillStyle = "#f7c948"; c2.font = "bold 110px system-ui, sans-serif";
+    c2.textAlign = "center"; c2.textBaseline = "middle";
+    c2.fillText("A", 230, 223);
+    c2.textAlign = "left"; c2.fillStyle = "#ffffff"; c2.font = "bold 64px system-ui, sans-serif";
+    c2.fillText("Advance Coin (ADC)", 375, 185);
+    c2.fillStyle = "#f7c948"; c2.font = "600 30px system-ui, sans-serif";
+    c2.fillText("Celo Mainnet Utility & Settlement Token • advancecoin.github.io", 375, 255);
+    document.getElementById("dlBanner").href = document.getElementById("banner").toDataURL("image/png");
+  </script>
+</body>
+</html>
