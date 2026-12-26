@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advance Coin (ADC) — Official Website</title>
+  <style>
+    :root { --bg: #0b1120; --surface: #131c31; --border: #24324d; --gold: #f7c948; --gold-dark: #d49b27; --text: #f8fafc; --muted: #94a3b8; }
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); margin: 0; line-height: 1.6; }
+    header { background: rgba(19, 28, 49, 0.95); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 10; }
+    .nav { max-width: 960px; margin: 0 auto; padding: 14px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--gold); text-decoration: none; font-size: 18px; }
+    .brand img { width: 32px; height: 32px; }
+    .links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .links a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; }
+    .links a:hover, .links a.active { color: var(--gold); }
+    main { max-width: 960px; margin: 0 auto; padding: 40px 20px; }
+    .hero { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 36px 24px; text-align: center; }
+    .hero img { width: 84px; height: 84px; margin-bottom: 14px; }
+    .pill { display: inline-block; background: rgba(247, 201, 72, 0.12); border: 1px solid var(--gold); color: var(--gold); padding: 4px 14px; border-radius: 999px; font-size: 12px; font-weight: 600; margin-bottom: 14px; }
+    h1 { margin: 0 0 12px; font-size: 32px; color: #fff; }
+    .sub { max-width: 640px; margin: 0 auto 24px; color: var(--muted); font-size: 16px; }
+    .contract-box { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 14px; max-width: 620px; margin: 0 auto 24px; word-break: break-all; font-size: 13px; }
+    .btns { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .btn { padding: 11px 22px; border-radius: 10px; font-weight: 600; font-size: 14px; text-decoration: none; }
+    .btn-primary { background: var(--gold); color: #0b1120; }
+    .btn-outline { border: 1px solid var(--border); color: var(--text); background: var(--bg); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; margin-top: 28px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px; }
+    .card h3 { margin: 0 0 8px; color: var(--gold); font-size: 17px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+    footer { border-top: 1px solid var(--border); margin-top: 48px; padding: 24px 20px; text-align: center; color: var(--muted); font-size: 13px; }
+    footer a { color: var(--gold); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="index.html"><img src="adc-logo.svg" alt="ADC" /> Advance Coin</a>
+      <nav class="links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">Ecosystem</a>
+        <a href="tokenomics.html">Tokenomics</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <img src="adc-logo.svg" alt="Advance Coin Logo" />
+      <div class="pill">Celo Mainnet • Verified ERC-20 Utility Token</div>
+      <h1>Advance Coin (ADC)</h1>
+      <p class="sub">A fast, low-fee utility and settlement token built on the Celo network for digital merchant payments, customer loyalty rewards, and real-world produce voucher redemptions.</p>
+      <div class="contract-box">
+        <strong style="color: var(--gold);">Official Contract Address (Celo Mainnet):</strong><br />
+        <code>0xDc03C0979c29030E774C03faE4E9d670E858DCb7</code>
+      </div>
+      <div class="btns">
+        <a class="btn btn-primary" href="tokenomics.html">View Token Specs</a>
+        <a class="btn btn-outline" href="about.html">Explore Ecosystem</a>
+        <a class="btn btn-outline" href="https://celoscan.io" target="_blank">Celoscan Explorer ↗</a>
+      </div>
+    </section>
+    <section class="grid">
+      <div class="card">
+        <h3>Merchant Settlement</h3>
+        <p>Sub-cent transaction fees and 5-second finality on Celo enable everyday retail payments without banking delays.</p>
+      </div>
+      <div class="card">
+        <h3>Loyalty & Rewards</h3>
+        <p>Businesses reward repeat buyers with ADC cashback redeemable for discounts on everyday consumable goods.</p>
+      </div>
+      <div class="card">
+        <h3>Produce Value Bridge</h3>
+        <p>Designed to anchor agricultural supply chains and standardized dried produce voucher redemptions.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+   Official Contact: <a href="mailto:advancedcoinadc@gmail.com">advancedcoinadc@gmail.com</a> &nbsp;|&nbsp;
+    <a href="about.html">Ecosystem</a> • <a href="tokenomics.html">Tokenomics</a> • <a href="contact.html">Contact</a>
+  </footer>
+</body>
+</html>
